@@ -90,7 +90,7 @@ License
 
 The original work is copyright 2025 Steve Pomeroy. The modifications are
 copyright 2026 Christopher Byrd. Both are licensed under
-[CC BY-SA 4.0][cc-by-sa].
+[CC BY-SA 4.0][cc-by-sa]; the full text is in [LICENSE](LICENSE).
 
 [original]: https://github.com/xxv/led-strand-spool
 [openscad]: https://openscad.org
